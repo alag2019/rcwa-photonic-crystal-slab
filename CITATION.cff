@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "RCWA for photonic-crystal slabs and metasurfaces"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "García-Vidal"
+        given-names: "F. J."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Fabry-Perot Resonance of Bilayer Metasurfaces"
+    journal: "Phys. Rev. Lett."
+    volume: 133
+    start: "226901"
+    year: 2024
+    doi: "10.1103/PhysRevLett.133.226901"
